@@ -44,18 +44,18 @@ void mapa() {
 void encerrar(int visitante, int ingresso) {
     int vingresso = ingresso * visitante;
     printf("O dinheiro ganho com os ingressos hoje é: %d\n", vingresso);
-    int manutencao = 8000;
+    int manutencao = 20000;
     printf("O custo de manutenção do parque é %d\n", manutencao);
-    int funcionarios = 12000;
+    int funcionarios = 30000;
     printf("O custo dos funcionários é %d\n", funcionarios);
     int total = vingresso - (manutencao + funcionarios);
-    if (ingresso > 150, total > -1) {
+    if (ingresso >= 151 && total > -1) {
         printf("A satisfação das pessoas é baixa, 1 estrela\nVocê perdeu\n");
     }
-    else if (ingresso < 150, ingresso > 90, total > -1) {
+    else if (ingresso <= 150 && ingresso >= 41 && total > -1) {
         printf("A satisfação das pessoas é mediana, 3 estrelas\nVocê ganhou\n");
     }
-    else if (ingresso < 50, total > -1) {
+    else if (ingresso <= 40 && total > -1) {
         printf("A satisfação das pessoas é excelente! 5 estrelas\nVocê ganhou\n");
     }
     else {
@@ -116,6 +116,7 @@ int main() {
                 }
                 else if (opcao2 == 3) {
                     encerrar(visitante, ingresso);
+                    return 0;
 
                 }
             }
