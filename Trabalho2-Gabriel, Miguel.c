@@ -9,10 +9,10 @@ struct Atracoes {
 };
 void construcao(struct Atracoes *atracoes) {
     fflush(stdin);
-    printf("Digite o tipo de atraï¿½ï¿½o que serï¿½ construï¿½da\n");
+    printf("Digite a atração que será construída\n");
     fgets(atracoes->brinquedos, 20, stdin);
     fflush(stdin);
-    printf("Dï¿½ um nome a atraï¿½ï¿½o\n");
+    printf("Dê um nome a atração\n");
     fgets(atracoes->nome, 30, stdin);
     fflush(stdin);
     printf("\n");
@@ -22,11 +22,11 @@ int ingresso;
 void ingressos() {
     printf("Escolha o valor do ingresso\n");
     scanf("%d", &ingresso);
-    printf("O valor de cada ingresso ï¿½ %d\n", ingresso);
+    printf("O valor de cada ingresso é %d\n", ingresso);
 }
 
 void menu(struct Atracoes *atracoes) {
-    printf("%s, %s\n", atracoes->brinquedos, atracoes->nome);
+    printf("%s%s\n", atracoes->brinquedos, atracoes->nome);
 }
 
 void mapa() {
@@ -37,13 +37,12 @@ void mapa() {
     printf("|           |---------3  |\n");
     printf("| 1---------|            |\n");
     printf("|           |            |\n");
-    printf("|           0            |\n");
+    printf("|           0 <--Você    |\n");
     printf(" --------|||||||--------- \n");
-    printf("\n", "VocÃª estÃ¡ no 0");
 }
 int pontos = 0;
 void jogar(struct Atracoes *atracoes) {
-    printf("Vocï¿½ foi no(a) %s\nVocï¿½ gannhou 5 pontos!\n", atracoes->nome);
+    printf("Você foi no(a) %s\nVocê gannhou 5 pontos!\n", atracoes->nome);
     pontos = pontos + 5;
     printf("Total de pontos: %d\n", pontos);
 }
@@ -53,21 +52,21 @@ void encerrar(int visitante, int ingresso) {
     printf("Dinheiro ganho com os ingressos hoje: %d\n", vingresso);
     printf("Dinheiro ganho com os pontos: %d\n", pontos * 20);
     int manutencao = 20000;
-    printf("Custo de manutenï¿½ï¿½o do parque: %d\n", manutencao);
+    printf("Custo de manutenção do parque: %d\n", manutencao);
     int funcionarios = 30000;
-    printf("Custo dos funcionï¿½rios: %d\n", funcionarios);
+    printf("Custo dos funcionários: %d\n", funcionarios);
     int total = vingresso + (pontos*20) - (manutencao + funcionarios);
     if (ingresso >= 151 && total > -1) {
-        printf("A satisfaï¿½ï¿½o das pessoas ï¿½ baixa, 1 estrela\nVocï¿½ perdeu\n");
+        printf("A satisfação das pessoas é baixa, 1 estrela\nVocê perdeu\n");
     }
     else if (ingresso <= 150 && ingresso >= 41 && total > -1) {
-        printf("A satisfaï¿½ï¿½o das pessoas ï¿½ mediana, 3 estrelas\nVocï¿½ ganhou\n");
+        printf("A satisfação das pessoas é mediana, 3 estrelas\nVocê ganhou\n");
     }
     else if (ingresso <= 40 && total > -1) {
-        printf("A satisfaï¿½ï¿½o das pessoas ï¿½ excelente! 5 estrelas\nVocï¿½ ganhou\n");
+        printf("A satisfação das pessoas é excelente! 5 estrelas\nVocê ganhou\n");
     }
     else {
-        printf("Vocï¿½ perdeu por endividamento\n");
+        printf("Você perdeu por endividamento\n");
     }
 }
 
@@ -87,18 +86,18 @@ int main() {
 
     int i = 0;
     printf("|-------------------MONTE SEU PARQUE--------------------|\n");
-    printf("|-----DIGITE OS Nï¿½MEROS PARA AS RESPECTIVAS FUNï¿½ï¿½ES-----|\n");
+    printf("|-----DIGITE OS NÚMEROS PARA AS RESPECTIVAS FUNÇÕES-----|\n");
     while(i == 0) {
         int opcao;
         printf("1.Construir o parque\n2.Valor dos ingresso\n3.Abrir o parque\n");
         scanf("%d", &opcao);
         if (opcao == 1) {
-            printf("Vocï¿½ construirï¿½ 4 atraï¿½ï¿½es\n");
+            printf("Você construirá 4 atrações\n");
             construcao(&atracoes1);
             construcao(&atracoes2);
             construcao(&atracoes3);
             construcao(&atracoes4);
-            printf("As atraï¿½ï¿½es foram construï¿½das\n");
+            printf("As atrações foram construídas\n");
         }
         else if (opcao == 2) {
             ingressos();
@@ -106,14 +105,14 @@ int main() {
         else if (opcao == 3) {
             i = i+1;
             printf("|---------------Bem vindo ao parque---------------|\n");
-            printf("|--Digite os nï¿½meros para as respectivas funï¿½ï¿½es--|\n");
+            printf("|--Digite os números para as respectivas funções--|\n");
             visitantes();
             int opcao2;
             while(1) {
-                printf("1.Menu\n2.Mapa\n3.Ir para as atraï¿½ï¿½es\n4.Encerrar o dia");
+                printf("1.Menu\n2.Mapa\n3.Ir para as atrações\n4.Encerrar o dia");
                 scanf("%d", &opcao2);
                 if (opcao2 == 1) {
-                    printf("nossas principais atraï¿½ï¿½es sï¿½o:\n");
+                    printf("nossas principais atrações são:\n");
                     menu(&atracoes1);
                     menu(&atracoes2);
                     menu(&atracoes3);
@@ -125,7 +124,8 @@ int main() {
                 else if (opcao2 == 3) {
                     mapa();
                     int o;
-                    printf("Para qual atraï¿½ï¿½o deseja ir?");
+                    printf("Para qual atração deseja ir?\n");
+                    printf("1. %s2. %s3. %s4. %s", atracoes1.nome, atracoes2.nome, atracoes3.nome, atracoes4.nome);
                     scanf("%d", &o);
                     if (o == 1) {
                         jogar(&atracoes1);
@@ -146,16 +146,17 @@ int main() {
 
                 }
                 else {
-                    printf("\nEsta opÃ§Ã£o nÃ£o existe");
+                    printf("\nEsta opção não existe");
                 }
             }
 
+            }
+             else {
+                printf("\nEsta opção não existe");
+             }
 
 
-        }
-        else {
-            printf("\nesta opÃ§Ã£o nÃ£o existe");
+
         }
 
     }
-}
