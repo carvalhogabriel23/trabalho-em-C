@@ -39,6 +39,7 @@ gastos de pagamento dos funcionários e manutenção das atrações, com o núme
 
 
 **No int main**
+
    .Primeiramente fizemos 4 separações para a struct atrações, sendo elas as: atracoes1, 2, 3 e 4, também criamos a variável "i" com valor 0 que vai servir
    mais pra frente para interromper um while;
    
