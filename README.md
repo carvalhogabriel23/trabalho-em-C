@@ -35,6 +35,8 @@ gastos de pagamento dos funcionários e manutenção das atrações, com o núme
    foi menor ou igual a 40, a satisfação é exclelente, menor ou igual a 150 e maior do que 40, a satisfação será mediana e se for maior do que 150, a satisfação
    será ruim, você só ganha o jogo se a satisfação for mediana ou excelente, junto de não ter ficado endividado;
 
+   <img width="907" height="447" alt="image" src="https://github.com/user-attachments/assets/80ffe4b2-85d2-42fd-a895-f5cdec16e676" />
+
 8.void visitantes: serve apenas para fazer com que o número de visitantes do parque seja aleatório, podendo chegar em até 2000
 
 
