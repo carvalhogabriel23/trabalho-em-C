@@ -45,12 +45,20 @@ gastos de pagamento dos funcionários e manutenção das atrações, com o núme
    .Criamos um while, em que se o valor de "i" não for igual a 0 ele irá parar, dentro deste while, criamos a variável opcao para a seleção de função no menu          e colocamos as condições;
 
    1. se a variável opcao foi igual a 1, o programa chamará a função de construcao para cada divisão da struct atracoes, para as 4 atrações do jogo serem criadas;
+      
    2. se opcao foi igual a 2, o programa chamará a função ingressos, para definir o valor dos ingressos;
+      
    3. se opcao for igual a 3, o programa vai alterar o valor de "i" para 1, assim encerrando o while e também, criando um while(1), que vai abrir um novo menu         interatvo, vai criar uma nova variável opcao2, que vai servir para a seleção desse novo menu, em que:
+      
       -> Se opcao2 for igual a 1, ele exibirá o menu, mostrando o nome e o que é cada atração;
+      
       -> Se opcao2 for igual a 2, o programa exibirá o mapa do parque;
+      
       -> Se opcao2 for igual a 3, o programa vai chamar a função mapa, criar uma nova variável "o" e pedir para você digitar a atração correspondente ao número no          mapa;
+      
          -> Se "o" for igual a 1, ele chamará a função jogar com as informações(apenas para exibir o nome) da atracoes1, se for igual a 2 vai ser da atracoes2 e               assim por diante;
+      
       -> se opcao2 for igual a 4, o programa chamará a função encerrar com o nome de 2 variáveis globais utilizadas entre parênteses, pois se não tiver vai dar           erro de poucos argumentos dentro dos parênteses e vai encerrar o programa com o return 0;
+      
    4. se um número não correspondente a uma função for digitado o programa exibirá a mensagem "Esta opção não existe" e continuará repitindo o while.
  
