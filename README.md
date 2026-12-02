@@ -13,18 +13,44 @@ gastos de pagamento dos funcionários e manutenção das atrações, com o núme
 ## Como fizemos a parte de C:
 **Cada função:**
 1. struct: criamos uma struct para que possamos armazenar o nome e o tipo(ex: montanha russa, roda gigante) de cada atração;
+ 
 2. void construcao: é a função responsável por armazenar o nome e o tipo de cada atração, usamos fgets, pois são vetores char
    utilizamos de um ponteiro para indicar que o valor das variáveis da struct seriam alteradas;
+   
 3. void ingressos: é uma função responsável unicamente por armazenar o valor de cada ingresso, sendo usada mais pra frente para o cálculo de renda,
    fizemos a variável ingressos fora do void para que seja uma variável global, pois iriamos usar este valor em outra função;
-5. void menu: é a função unicamente responsável por listar o nome das atrações e seus tipos, usamos de um ponteiro para exibir as variáveis da struct;
-6. void mapa: é uma função responsável por exibir o mapa do jogo, utilizamos de vários printf e usamos apenas caracteres do declado, "|" e "-" para as
+   
+4. void menu: é a função unicamente responsável por listar o nome das atrações e seus tipos, usamos de um ponteiro para exibir as variáveis da struct;
+
+5. void mapa: é uma função responsável por exibir o mapa do jogo, utilizamos de vários printf e usamos apenas caracteres do declado, "|" e "-" para as
    estradas e limites, junto de "_", e números para indicar as localizações, 0 é o lugar em que você está e "1", "2", "3", "4 "são indicadores das atrações;
-7. void jogar: é a função responsável por fazer você visitar as atrações, em que ela escreve a atração na tela e adiciona 5 na variável pontos declarada
+   
+6. void jogar: é a função responsável por fazer você visitar as atrações, em que ela escreve a atração na tela e adiciona 5 na variável pontos declarada
    fora da função e exibe os pontos atuais;
-8. void encerrar: é a função responsável por encerrar o jogo, onde o cálculo do dinheiro total é realizado, calculando o valor obtido com os ingressos
+   
+7.void encerrar: é a função responsável por encerrar o jogo, onde o cálculo do dinheiro total é realizado, calculando o valor obtido com os ingressos
    (visitantes * ingressos), o valor ganho com os pontos da função jogos, onde cada ponto corresponde a 20 moedas e os gastos com o salário dos funcionários
    (30000) e manutenção do parque (20000), o programa soma os valores ganhos com os pontos e ingressos e subtrai pelos gastos com funcionários e manutenção,
    dependendo do quanto você conseguiu no dia e no quão caro são os ingressos, a satisfação das pessoas pode ser excelente, mediana ou ruim, se o ingresso
    foi menor ou igual a 40, a satisfação é exclelente, menor ou igual a 150 e maior do que 40, a satisfação será mediana e se for maior do que 150, a satisfação
    será ruim, você só ganha o jogo se a satisfação for mediana ou excelente, junto de não ter ficado endividado;
+
+8.void visitantes: serve apenas para fazer com que o número de visitantes do parque seja aleatório, podendo chegar em até 2000
+
+
+**No int main**
+   .Primeiramente fizemos 4 separações para a struct atrações, sendo elas as: atracoes1, 2, 3 e 4, também criamos a variável "i" com valor 0 que vai servir
+   mais pra frente para interromper um while;
+   
+   .Criamos um while, em que se o valor de "i" não for igual a 0 ele irá parar, dentro deste while, criamos a variável opcao para a seleção de função no menu          e colocamos as condições;
+
+   1. se a variável opcao foi igual a 1, o programa chamará a função de construcao para cada divisão da struct atracoes, para as 4 atrações do jogo serem criadas;
+   2. se opcao foi igual a 2, o programa chamará a função ingressos, para definir o valor dos ingressos;
+   3. se opcao for igual a 3, o programa vai alterar o valor de "i" para 1, assim encerrando o while e também, criando um while(1), que vai abrir um novo menu         interatvo, vai criar uma nova variável opcao2, que vai servir para a seleção desse novo menu, em que:
+      .Se opcao2 for igual a 1, ele exibirá o menu, mostrando o nome e o que é cada atração;
+      .Se opcao2 for igual a 2, o programa exibirá o mapa do parque;
+      .Se opcao2 for igual a 3, o programa vai chamar a função mapa, criar uma nova variável "o" e pedir para você digitar a atração correspondente ao número no          mapa;
+         - Se "o" for igual a 1, ele chamará a função jogar com as informações(apenas para exibir o nome) da atracoes1, se for igual a 2 vai ser da atracoes2 e               assim por diante;
+      .se opcao2 for igual a 4, o programa chamará a função encerrar com o nome de 2 variáveis globais utilizadas entre parênteses, pois se não tiver vai dar erro        de poucos argumentos dentro dos parênteses e vai encerrar o programa com o return 0;
+   4. se um número não correspondente a uma função for digitado o programa exibirá a mensagem "Esta opção não existe" e continuará repitindo o while.
+ 
