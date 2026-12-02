@@ -39,6 +39,7 @@ void mapa() {
     printf("|           |            |\n");
     printf("|           0            |\n");
     printf(" --------|||||||--------- \n");
+    printf("\n", "Você está no 0");
 }
 int pontos = 0;
 void jogar(struct Atracoes *atracoes) {
