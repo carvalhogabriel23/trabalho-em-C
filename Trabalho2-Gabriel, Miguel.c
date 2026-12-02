@@ -40,15 +40,22 @@ void mapa() {
     printf("|           0            |\n");
     printf(" --------|||||||--------- \n");
 }
+int pontos = 0;
+void jogar(struct Atracoes *atracoes) {
+    printf("Você foi no(a) %s\nVocê gannhou 5 pontos!\n", atracoes->nome);
+    pontos = pontos + 5;
+    printf("Total de pontos: %d\n", pontos);
+}
 
 void encerrar(int visitante, int ingresso) {
     int vingresso = ingresso * visitante;
-    printf("O dinheiro ganho com os ingressos hoje é: %d\n", vingresso);
+    printf("Dinheiro ganho com os ingressos hoje: %d\n", vingresso);
+    printf("Dinheiro ganho com os pontos: %d\n", pontos * 20);
     int manutencao = 20000;
-    printf("O custo de manutenção do parque é %d\n", manutencao);
+    printf("Custo de manutenção do parque: %d\n", manutencao);
     int funcionarios = 30000;
-    printf("O custo dos funcionários é %d\n", funcionarios);
-    int total = vingresso - (manutencao + funcionarios);
+    printf("Custo dos funcionários: %d\n", funcionarios);
+    int total = vingresso + (pontos*20) - (manutencao + funcionarios);
     if (ingresso >= 151 && total > -1) {
         printf("A satisfação das pessoas é baixa, 1 estrela\nVocê perdeu\n");
     }
@@ -102,7 +109,7 @@ int main() {
             visitantes();
             int opcao2;
             while(1) {
-                printf("1.Menu\n2.Mapa\n3.Encerrar o dia");
+                printf("1.Menu\n2.Mapa\n3.Ir para as atrações\n4.Encerrar o dia");
                 scanf("%d", &opcao2);
                 if (opcao2 == 1) {
                     printf("nossas principais atrações são:\n");
@@ -115,6 +122,24 @@ int main() {
                     mapa();
                 }
                 else if (opcao2 == 3) {
+                    mapa();
+                    int o;
+                    printf("Para qual atração deseja ir?");
+                    scanf("%d", &o);
+                    if (o == 1) {
+                        jogar(&atracoes1);
+                    }
+                    else if (o == 2) {
+                        jogar(&atracoes2);
+                    }
+                    else if (o == 3) {
+                        jogar(&atracoes3);
+                    }
+                    else if (o == 4) {
+                        jogar(&atracoes4);
+                    }
+                }
+                else if (opcao2 == 4) {
                     encerrar(visitante, ingresso);
                     return 0;
 
