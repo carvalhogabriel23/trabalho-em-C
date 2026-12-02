@@ -64,4 +64,9 @@ gastos de pagamento dos funcionários e manutenção das atrações, com o núme
       -> se opcao2 for igual a 4, o programa chamará a função encerrar com o nome de 2 variáveis globais utilizadas entre parênteses, pois se não tiver vai dar           erro de poucos argumentos dentro dos parênteses e vai encerrar o programa com o return 0;
       
    4. se um número não correspondente a uma função for digitado o programa exibirá a mensagem "Esta opção não existe" e continuará repitindo o while.
+
+      ## Código funcionando abaixo:
+
+      <img width="687" height="687" alt="image" src="https://github.com/user-attachments/assets/7a80488d-5273-4789-bbd8-a8f59c09e820" />
+
  
