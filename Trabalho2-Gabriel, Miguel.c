@@ -9,7 +9,7 @@ struct Atracoes {
 };
 void construcao(struct Atracoes *atracoes) {
     fflush(stdin);
-    printf("Digite a atra��o que ser� constru�da\n");
+    printf("Digite o tipo de atra��o que ser� constru�da\n");
     fgets(atracoes->brinquedos, 20, stdin);
     fflush(stdin);
     printf("D� um nome a atra��o\n");
