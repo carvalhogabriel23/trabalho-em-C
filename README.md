@@ -1,5 +1,5 @@
 # trabalho-em-C
-## Trabalho em C - Gabriel e Miguel
+#### Trabalho em C - Gabriel e Miguel
 <p align="center"><strong>Este projeto foi desenvolvido por Gabriel e Miguel como um simulador de parque de diversões</strong></p>
 
 Este projeto é um simulador de um parque de diversões, onde você constrói suas próprias atrações, dando nome e o que é a atração, o valor dos ingressos
