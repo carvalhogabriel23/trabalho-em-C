@@ -145,7 +145,7 @@ int main() {
 
                 }
                 else {
-                    printf("\nEsta opção não existe")
+                    printf("\nEsta opção não existe");
                 }
             }
 
@@ -153,7 +153,7 @@ int main() {
 
         }
         else {
-            printf("\nesta opção não existe")
+            printf("\nesta opção não existe");
         }
 
     }
