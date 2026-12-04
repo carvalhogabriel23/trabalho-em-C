@@ -69,5 +69,5 @@ gastos de pagamento dos funcionários e manutenção das atrações, com o núme
 
       <img width="687" height="687" alt="image" src="https://github.com/user-attachments/assets/7a80488d-5273-4789-bbd8-a8f59c09e820" />
 
-]<img width="999" height="297" alt="Captura de tela 2026-12-03 215240" src="https://github.com/user-attachments/assets/760b8eff-eced-4b83-9cbf-a2809b1fc3ff" />
+<img width="999" height="297" alt="Captura de tela 2026-12-03 215240" src="https://github.com/user-attachments/assets/760b8eff-eced-4b83-9cbf-a2809b1fc3ff" />
 
