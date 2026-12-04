@@ -1,4 +1,4 @@
-# trabalho-em-C
+# Trabalho final
 ### Trabalho em C - Gabriel e Miguel
 <p align="center"><strong>Este projeto foi desenvolvido por Gabriel e Miguel como um simulador de parque de diversões</strong></p>
 
@@ -69,5 +69,59 @@ gastos de pagamento dos funcionários e manutenção das atrações, com o núme
 
       <img width="687" height="687" alt="image" src="https://github.com/user-attachments/assets/7a80488d-5273-4789-bbd8-a8f59c09e820" />
 
+
+# Esquema para o banco de dados no draw.io
+
 <img width="999" height="297" alt="Captura de tela 2026-12-03 215240" src="https://github.com/user-attachments/assets/760b8eff-eced-4b83-9cbf-a2809b1fc3ff" />
+
+
+# SQL
+## Explicando o código em SQL
+O banco de dados foi feito pensando no código em C, tendo um tema de parque de diversões
+
+**Tabelas**
+1. parquedediversoes: esta tabela foi onde criamos todas as variáveis sobre o parque ao todo, como o id do parque, nome do parque, preço dos ingressos, etc;
+2. 
+   <img width="404" height="139" alt="image" src="https://github.com/user-attachments/assets/c5add475-96cc-43ed-955b-0542337338b3" />
+
+2.cadastrovisitante: esta tabela foi onde crimos as variáveis que armazenariam os dados dos visitantes do parque, dando um id para eles, armazenando nome, cpf e outras informações;
+
+<img width="389" height="139" alt="image" src="https://github.com/user-attachments/assets/592fda5e-d43c-468b-9d76-a9b43ce95574" />
+
+3.funcionarios: esta tabela é onde armazenamos as informações dos funcionários, como nome(chave estrangeira usada na próxima tabela, sendo especificada como UNIQUE, pois é uma foreing key e se não for especificada como unique, o código da erro de mismatch), id, cargo e turno;
+
+<img width="384" height="147" alt="image" src="https://github.com/user-attachments/assets/e92ce1b0-af92-4ed2-989e-38f2e0de5feb" />
+
+4.manutencao: esta tabela é a responsável por armazenar os dados da ultima manutenção feita no parque, como o brinquedo averiguado, a pessoa(uma foreing key) que fez, e a data em que foi realizada;
+
+<img width="557" height="124" alt="image" src="https://github.com/user-attachments/assets/b1623364-ac57-420d-bf99-5d3a528f0b3d" />
+
+**Comandos**
+1.insert: nos insert, colocamos cada informação de cada tabela, criando no total 5 visitantes e 5 funcionários, além de preencher as informações das outras tabelas
+
+<img width="895" height="329" alt="image" src="https://github.com/user-attachments/assets/bd1a2349-3af2-4b99-8de1-15ae22f91dc5" />
+
+2.select * from: colocamos 4 select from para cada tabela ser exibida;
+
+<img width="287" height="66" alt="image" src="https://github.com/user-attachments/assets/fa1967e6-f002-4707-919a-c35a08bfbb77" />
+
+3.update: fizemos um update na tabela parquedediversoes para alterar o valor dos ingressos de 30 para 40.50;
+
+<img width="222" height="54" alt="image" src="https://github.com/user-attachments/assets/fcb244b6-689a-4637-858c-323d52c360ca" />
+
+4.delete: deletamos o registro na tabela funcionários onde o id era 4, ou seja, o gilberto;
+
+<img width="250" height="35" alt="image" src="https://github.com/user-attachments/assets/3ccd4ba7-79f5-403f-b718-3fe2b97533c9" />
+
+5: select * from especificado: fizemos um select * from para que apenas na tabela funcionarios, os funcionários com o cargo de Operador de brinquedos/manutenção fossem exibidos;
+
+<img width="627" height="23" alt="image" src="https://github.com/user-attachments/assets/f80ac54f-7b91-43d1-88d8-c412e02c6de8" />
+
+
+
+
+
+
+
+
 
