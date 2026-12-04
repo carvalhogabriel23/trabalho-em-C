@@ -80,7 +80,7 @@ gastos de pagamento dos funcionários e manutenção das atrações, com o núme
 O banco de dados foi feito pensando no código em C, tendo um tema de parque de diversões
 
 **Tabelas**
-1. parquedediversoes: esta tabela foi onde criamos todas as variáveis sobre o parque ao todo, como o id do parque, nome do parque, preço dos ingressos, etc; 
+1.  parquedediversoes: esta tabela foi onde criamos todas as variáveis sobre o parque ao todo, como o id do parque, nome do parque, preço dos ingressos, etc; 
 
  <img width="404" height="139" alt="image" src="https://github.com/user-attachments/assets/c5add475-96cc-43ed-955b-0542337338b3" />
 
