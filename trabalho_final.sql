@@ -44,7 +44,7 @@ VALUES ('antônio', 'rosimerefrotte3@gmail.com', 9723106452, "886.838.900-23", '
 ('Cristino', 'cristinoant65@gmail.com', 4337937875, "877.607.330-03", '1999 - 11 - 29');
 
 INSERT INTO funcionarios (nome_funcionario, cargo, turno, salario, cpf)
-VALUES ('Marcos', 'Operador de brinquedos/manutenção', 'noturo', 2000, "940.952.190-41"),
+VALUES ('Marcos', 'Operador de brinquedos/manutenção', 'noturno', 2000, "940.952.190-41"),
 ('Valentina', 'Operador de brinquedos/manutenção', 'noturno', 2000, "761.132.740-20"),
 ('Rosângela', 'Bilheteiro', 'noturno', 1000, "022.602.640-00"),
 ('Gilberto', 'Bilheteiro', 'noturno', 1000, "972.390.280-03"),
